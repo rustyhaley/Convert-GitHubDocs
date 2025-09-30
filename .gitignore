@@ -1,0 +1,12 @@
+# Ignore the documentation input directories
+/reference/commands/
+/reference/concepts/
+
+# Ignore all generated PDF and HTML files
+*.pdf
+*.html
+
+# Ignore common PowerShell/IDE temporary files
+*.vscode/
+*.vs/
+.history/
